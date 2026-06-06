@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="dsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Teks di TENGAH dengan text-anchor="middle" -->
+  <text x="120" y="42" font-family="'Poppins', system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#1e293b" letter-spacing="-1" text-anchor="middle">
+    Dev<tspan fill="url(#dsGrad)">Space</tspan>
+  </text>
+</svg>
